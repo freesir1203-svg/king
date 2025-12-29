@@ -1,0 +1,12 @@
+{
+  "name": "Codespace Cloud VNC",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "bash .devcontainer/setup-vnc.sh",
+  "forwardPorts": [8443],
+  "portsAttributes": {
+    "8443": {
+      "label": "VNC Web Access",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
